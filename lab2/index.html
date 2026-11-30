@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Виконання завдання 1 (таблиця зі зміною кольорів) та 2 (реалізація годинника за двома способами)">
+  <title>Лабораторна робота 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="task-section">
+    <h2>Завдання 1</h2>
+    <table>
+      <colgroup>
+          <col style="width: 25%;">
+          <col style="width: 25%;">   <!-- Перший рядок займає 50%-->
+          <col style="width: 25%;">
+          <col style="width: 25%;">
+          <col>
+      </colgroup>
+      <!-- 1-й рядок -->
+      <tr>
+        <td colspan="2" rowspan="2">Попович</td>
+        <td>Мілана</td>
+        <td>Олександрівна</td>
+      </tr>
+      <!-- 2-й рядок -->
+      <tr>
+        <td>Група: ІО-46</td>
+        <td>Лабораторна робота №2, Варіант №7</td>
+      </tr>
+      <!-- 3-й рядок -->
+      <tr>
+        <td colspan="2"></td>
+        <td></td>
+        <td rowspan="2"></td>
+      </tr>
+      <!-- 4-й рядок -->
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="task-section">
+    <h2>Завдання 2</h2>
+    <div class="wrapper">
+      <div class="item">
+          <h3>Спосіб 1: position</h3>
+          <div class="clock clock-position">
+              <div class="dot dot-top"></div>
+              <div class="dot dot-bottom"></div>
+              <div class="dot dot-left"></div>
+              <div class="dot dot-right"></div>
+              <div class="hand hand-vertical"></div>
+              <div class="hand hand-horizontal"></div>
+          </div>
+      </div>
+
+      <div class="item">
+          <h3>Спосіб 2: transform</h3>
+          <div class="clock clock-transform">
+              <div class="dot dot-top"></div>
+              <div class="dot dot-bottom"></div>
+              <div class="dot dot-left"></div>
+              <div class="dot dot-right"></div>
+              <div class="hand hand-vertical"></div>
+              <div class="hand hand-horizontal"></div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
