@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    color: #111;
+    min-height: 100vh;
+}
+
+/* Верхня панель із кнопкою Download та статусом */
+.top-bar {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 16px 24px;
+    gap: 12px;
+}
+.btn-download {
+    background-color: #114393;
+    color: #ffffff;
+    border: 1px solid #021532;
+    border-radius: 4px;
+    padding: 10px 26px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color;
+}
+.btn-download:hover {
+    background-color: #53719b;
+}
+.btn-download:active {
+    transform: scale(0.98);
+}
+.btn-download:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+.status-text {
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 400;
+    color: #0a1c36;
+    min-height: 42px;
+    text-align: center;
+}
+.status-text.error {
+    color: #b00020;
+    font-weight: 600;
+}
+
+/* Сітка карток користувачів (5 колонок) */
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    width: 100%;
+    padding: 0 12px 24px;
+}
+.user-card {
+    background-color: #114393;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.user-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+.user-info {
+    padding: 18px 16px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #d7e7ff;
+}
+.user-info p {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+.user-info strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Адаптивність для планшетів та смартфонів */
+@media (max-width: 1024px) {
+    .users-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media (max-width: 640px) {
+    .users-grid {
+        grid-template-columns: 1fr;
+        padding: 0 12px 24px;
+        gap: 14px;
+    }
+}

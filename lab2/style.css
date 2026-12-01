@@ -1,0 +1,160 @@
+:root {
+  /* Кольори за варіантом (nn = 07) */
+  --row1-bg: #078f8f;
+  --row1-text: #ffffff; /* Контрастний колір для 1-го рядка з Adobe Color */
+  --row2-bg: #f5f507;
+  --row2-text: #1a1a00; /* Контрастний колір для 2-го рядка з Adobe Color */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+/* Відступ між завданнями 1 та 2 */
+.task-section {
+  margin-bottom: 45px;
+}
+
+/* Стилі Завдання 1 */
+
+table {
+  width: 100%;
+  max-width: 800px;
+  border-collapse: collapse;
+  table-layout: fixed;      /* Для фіксації ширини стовпців*/
+  font-family: sans-serif;
+}
+td {
+  border: 2px solid #666;
+  padding: 10px 14px;
+  text-align: center;
+  height: 36px;
+  word-wrap: break-word;        /* Перенесення слів з рядка*/
+}
+/* 1-й рядок: базові кольори */
+tr:nth-child(1) {
+  background-color: var(--row1-bg);
+  color: var(--row1-text);
+}
+/* 2-й рядок: базові кольори */
+tr:nth-child(2) {
+  background-color: var(--row2-bg);
+  color: var(--row2-text);
+}
+/* hover на 1-й рядок: кольори змінюються на кольори 2-го рядка */
+tr:nth-child(1):hover {
+  background-color: var(--row2-bg);
+  color: var(--row2-text);
+}
+/* hover на 2-й рядок: кольори змінюються на кольори 1-го рядка */
+tr:nth-child(2):hover {
+  background-color: var(--row1-bg);
+  color: var(--row1-text);
+}
+
+/* Стилі завдання 2 */
+
+.wrapper {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+.item {
+  text-align: center;
+}
+
+/* Базовий корпус годинника */
+.clock {
+  width: 220px;
+  height: 220px;
+  background-color: #f0f0f0;
+  border: 2px solid #111;
+  border-radius: 32px;
+  position: relative;
+}
+/* Базовий стиль червоних точок */
+.dot {
+  width: 22px;
+  height: 22px;
+  background-color: #ff0000;
+  border: 2px solid #111;
+  border-radius: 50%;
+  position: absolute;
+}
+/* Базовий стиль стрілок */
+.hand {
+  background-color: #000;
+  position: absolute;
+}
+
+/* 1. Позиціонування  через top, left, right, bottom */
+
+/* Розмір корпусу 220x220, внутрішня область 216x216 (через border 2px).
+   Центр по осі = (216 - 22) / 2 = 97px */
+.clock-position .dot-top {
+  top: 12px;
+  left: 97px;
+}
+.clock-position .dot-bottom {
+  bottom: 12px;
+  left: 97px;
+}
+.clock-position .dot-left {
+  left: 12px;
+  top: 97px;
+}
+.clock-position .dot-right {
+  right: 12px;
+  top: 97px;
+}
+/* Вертикальна стрілка (ширина 7px -> центр: (216 - 7) / 2 = 104.5px) */
+.clock-position .hand-vertical {
+  width: 7px;
+  height: 112px;
+  top: 22px;
+  left: 104.5px;
+}
+/* Горизонтальна стрілка (висота 7px -> центр: (216 - 7) / 2 = 104.5px) */
+.clock-position .hand-horizontal {
+  width: 84px;
+  height: 7px;
+  top: 104.5px;
+  left: 90px;
+}
+
+/* 2. Розташування через властивість transform */
+
+/* Усі дочірні елементи знаходяться в одній початковій точці (0, 0),
+   та розставляються через transform: translate(...) */
+.clock-transform .dot,
+.clock-transform .hand {
+  top: 0;
+  left: 0;
+}
+.clock-transform .dot-top {
+  transform: translate(97px, 12px);
+}
+.clock-transform .dot-bottom {
+  transform: translate(97px, 182px);
+}
+.clock-transform .dot-left {
+  transform: translate(12px, 97px);
+}
+.clock-transform .dot-right {
+  transform: translate(182px, 97px);
+}
+.clock-transform .hand-vertical {
+  width: 7px;
+  height: 112px;
+  transform: translate(104.5px, 22px);
+}
+.clock-transform .hand-horizontal {
+  width: 84px;
+  height: 7px;
+  transform: translate(90px, 104.5px);
+}
