@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+  background-color: #ffffff;
+}
+
+/* Основний контейнер */
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1200px;
+  height: 100dvh; /* Повна висота видимого вікна браузера */
+  margin: 0 auto;
+  /* Адаптивні відступи та розмір тексту */
+  /* padding: вертикальні та горизонтальні відступи (не менше 20px, не більше 90px) */
+  padding: clamp(20px, 6vh, 60px) clamp(20px, 7vw, 90px);
+  /* font-size: шрифт не менше 18px, не більше 32px */
+  font-size: clamp(18px, 2.5vw, 32px); 
+  font-weight: bold;
+  color: #333435;
+}
+/* Спільне центрування тексту всередині блоків */
+.header,
+.main-img,
+.sidebar-text,
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+/* Верхній блок (Text) */
+.header {
+  width: 100%;
+  height: 20%;
+  background-color: #70a7df;
+}
+/* Контейнер середнього ряду */
+.middle {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 50%;
+}
+/* Середній лівий блок (Img.) */
+.main-img {
+  flex: 0 0 75%;
+  height: 100%;
+  background-color: #bce68b;
+}
+/* Середній правий блок (Text) */
+.sidebar-text {
+  flex: 0 0 25%;
+  height: 100%;
+  background-color: #93b071;
+}
+/* Нижній блок (Img.) */
+.footer {
+  width: 100%;
+  height: 30%;
+  background-color: #fac0f6;
+}
+
+/* Адаптивність для різних пристроїв */
+@media (max-width: 750px) {
+  .container {
+    height: 100dvh; /*Прив'язка до повної висоти екрана */
+    padding: 16px;
+  }
+  .header {
+    height: 20%;
+  }
+  .middle {
+    flex-direction: column;
+    height: 50%;
+  }
+  .main-img,
+  .sidebar-text {
+    flex: auto;
+    width: 100%;
+  }
+  .main-img {
+    height: 75%;
+  }
+  .sidebar-text {
+    height: 25%;
+  }
+  .footer {
+    height: 30%;
+  }
+}
