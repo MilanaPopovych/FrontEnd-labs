@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Виконання завдання 1: 
+    форма з персональними даними, завдання 2: зафарбовування рядків таблиці">
+    <title>Лабораторна робота 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initTable()">
+    <main class="page-wrapper">
+        <!-- Завдання 1 -->
+        <section class="task-section" id="task1">
+            <div class="form-layout">
+                <div class="form-box">
+                    <h2>Форма для заповнення</h2>
+                    <form id="validation-form" onsubmit="return validateForm(this)" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="pib" name="pib" placeholder="ПІБ (напр. Попович М.О.)">
+                            <small class="error-hint">Формат: ТТТТТТ Т.Т. (напр. Власюк В.А.)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="group" name="group" placeholder="Група (напр. ІО-46)">
+                            <small class="error-hint">Формат: ТТ-ЧЧ (напр. ІО-46)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="phone" name="phone" placeholder="Телефон (напр. (099)-305-84-42)">
+                            <small class="error-hint">Формат: (ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ</small>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="id-card" name="id-card" placeholder="ID-card (напр. АВ №123456)">
+                            <small class="error-hint">Формат: ТТ №ЧЧЧЧЧЧ</small>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="faculty" name="faculty" placeholder="Факультет (напр. ФІОТ)">
+                            <small class="error-hint">Формат: ТТТТ (4 великі літери)</small>
+                        </div>
+
+                        <input type="submit" value="Підтвердити" class="btn-submit">
+                    </form>
+                </div>
+                <!-- Блок виведення даних праворуч -->
+                <div class="output-box" id="output-box">
+                    <h2>Введені дані</h2>
+                    <div id="output-content">
+                        <p class="placeholder-text">Заповніть форму та натисніть «Підтвердити»</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- Завдання 2 (Варіант 7) -->
+        <section class="task-section" id="task2">
+            <h2>Завдання 2 (Варіант 7)</h2>
+            <div class="palette-controls">
+                <label for="color-picker">Оберіть колір з палітри:</label>
+                <input type="color" id="color-picker" value="#4ea8de">
+            </div>
+
+            <div class="table-container">
+                <table id="grid-table"></table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
