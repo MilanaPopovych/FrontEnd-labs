@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <!-- Верхня панель (Topbar) -->
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <div class="topbar__contacts">
+            <label
+              for="question-toggle"
+              class="topbar__link topbar__link--question"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <circle cx="12" cy="17" r="1" fill="currentColor" />
+              </svg>
+              <span>Have a question?</span>
+            </label>
+
+            <a href="tel:+1020123456" class="topbar__link">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>10 20 123 456</span>
+            </a>
+
+            <a href="mailto:info@mydomain.com" class="topbar__link">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="2"
+                  y="4"
+                  width="20"
+                  height="16"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="m22 6-10 7L2 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>info@mydomain.com</span>
+            </a>
+          </div>
+
+          <div class="topbar__actions">
+            <a href="auth.html?mode=login" class="btn-login">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="5"
+                  y="11"
+                  width="14"
+                  height="10"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M8 11V7a4 4 0 0 1 8 0v4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>Log In</span>
+            </a>
+            <a href="auth.html?mode=register" class="btn-register">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="9"
+                  cy="7"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <line
+                  x1="19"
+                  y1="8"
+                  x2="19"
+                  y2="14"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <line
+                  x1="22"
+                  y1="11"
+                  x2="16"
+                  y2="11"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>Register</span>
+            </a>
+          </div>
+        </div>
+
+        <input
+          type="checkbox"
+          id="question-toggle"
+          class="question-toggle"
+          hidden
+        />
+
+        <div class="question-dropdown">
+          <div class="container question-dropdown__inner">
+            <div class="question-dropdown__header">
+              <h3 class="question-dropdown__title">Have a Question? Ask Us</h3>
+              <label
+                for="question-toggle"
+                class="question-dropdown__close"
+                aria-label="Закрити форму"
+                >&times;</label
+              >
+            </div>
+
+            <form class="question-form" action="#" method="post">
+              <div class="question-form__row">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <textarea
+                name="message"
+                rows="3"
+                placeholder="Write your question here..."
+                required
+              ></textarea>
+              <button type="submit" class="btn-submit">Send Question</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Основна навігація (Main Navbar) -->
+      <div class="navbar">
+        <div class="container navbar__inner">
+          <a href="index.html" class="logo">
+            <span class="logo__badge">A</span>
+            <span class="logo__text">Academics</span>
+          </a>
+
+          <nav class="nav" aria-label="Головне меню">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="index.html" class="nav__link">Home</a>
+              </li>
+              <li class="nav__item nav__item--dropdown">
+                <a href="about.html" class="nav__link">About Us ▾</a>
+                <ul class="dropdown">
+                  <li>
+                    <a href="about.html#teachers" class="dropdown__link"
+                      >Our Teachers</a
+                    >
+                  </li>
+                  <li>
+                    <a href="about.html#university" class="dropdown__link"
+                      >Our University</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav__item">
+                <a href="admissions.html" class="nav__link nav__link--active"
+                  >Admissions</a
+                >
+              </li>
+              <li class="nav__item">
+                <a href="courses.html" class="nav__link">Courses</a>
+              </li>
+              <li class="nav__item">
+                <a href="contact.html" class="nav__link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="socials">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--fb"
+              aria-label="Facebook"
+            ></a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--tw"
+              aria-label="Twitter"
+            ></a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--in"
+              aria-label="LinkedIn"
+            ></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Внутрішній банер сторінки -->
+      <section
+        class="page-banner"
+        style="background-image: url('images/students-0.jpg')"
+      >
+        <div class="hero__overlay"></div>
+        <div class="container page-banner__content">
+          <h1 class="page-banner__title">Admissions</h1>
+          <nav class="breadcrumbs" aria-label="Хлібні крихти">
+            <a href="index.html" class="breadcrumbs__link">Home</a>
+            <span class="breadcrumbs__sep">/</span>
+            <span class="breadcrumbs__current">Admissions</span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- Вимоги до вступу та документи -->
+      <section class="admissions-section">
+        <div class="container">
+          <div class="admissions-grid">
+            <div class="admissions-media">
+              <img
+                src="images/students-1.jpg"
+                alt="College Requirements"
+              />
+            </div>
+            <div class="admissions-content">
+              <h2 class="admissions-title">College Requirements</h2>
+              <p class="admissions-text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. At
+                itaque dolore libero corrupti! Itaque, delectus? Voluptatibus
+                assumenda omnis tempora ullam alias amet eveniet voluptas,
+                incidunt quasi aut officiis porro ad.
+              </p>
+              <ul class="admissions-checklist">
+                <li>Атестат про повну загальну середню освіту або диплом</li>
+                <li>Сертифікати вступних випробувань та мотиваційний лист</li>
+                <li>Заповнена онлайн-заява в кабінеті абітурієнта</li>
+                <li>Копія документа, що посвідчує особу</li>
+              </ul>
+              <a href="auth.html?mode=register" class="btn-primary"
+                >Apply Online Now</a
+              >
+            </div>
+          </div>
+
+          <div class="admissions-grid admissions-grid--reverse">
+            <div class="admissions-media">
+              <img
+                src="images/course-2.jpg"
+                alt="Transferees and International Students"
+              />
+            </div>
+            <div class="admissions-content">
+              <h2 class="admissions-title">Transferees &amp; Grants</h2>
+              <p class="admissions-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem veritatis ipsam aspernatur nostrum ut quis, nesciunt ab facere necessitatibus delectus saepe eius, tenetur, quibusdam doloremque ex consectetur est quisquam debitis.
+              </p>
+              <ul class="admissions-checklist">
+                <li>Академічна довідка з попереднього місця навчання</li>
+                <li>Перезарахування кредитів ECTS за профільними дисциплінами</li>
+                <li>Співбесіда з координатором освітньої програми</li>
+              </ul>
+              <a href="contact.html" class="btn-primary"
+                >Contact Admissions Office</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Етапи вступної кампанії -->
+      <section class="admissions-steps">
+        <div class="container">
+          <h2 class="section-title">How To Apply</h2>
+          <p class="section-subtitle">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, esse.
+          </p>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-card__num">Step 01</span>
+              <h3 class="step-card__title">Create Student Account</h3>
+              <p class="step-card__text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati voluptate aperiam fugit tempore sapiente voluptatem?
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-card__num">Step 02</span>
+              <h3 class="step-card__title">Submit Documents</h3>
+              <p class="step-card__text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sunt, maxime officia.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-card__num">Step 03</span>
+              <h3 class="step-card__title">Enrollment &amp; Start</h3>
+              <p class="step-card__text">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio, eaque.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="about-footer" id="footer-about">
+      <div class="container about-footer__grid">
+        <div class="about-footer__heading">
+          <h2 class="about-footer__title">About Our University</h2>
+        </div>
+        <div class="about-footer__content">
+          <p class="about-footer__text">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem nesciunt
+            quaerat ad reiciendis perferendis voluptate fugiat sunt fuga error
+            totam.
+          </p>
+          <p class="about-footer__text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus
+            assumenda omnis tempora ullam alias amet eveniet voluptas, incidunt
+            quasi aut officiis porro ad, expedita saepe necessitatibus rem
+            debitis architecto dolore? Nam omnis sapiente placeat blanditiis
+            voluptas dignissimos, itaque fugit a laudantium adipisci dolorem enim
+            ipsum cum molestias? Quod quae molestias modi fugiat quisquam.
+            Eligendi recusandae officiis debitis quas beatae aliquam!
+          </p>
+          <a href="about.html" class="about-footer__link">Read more</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

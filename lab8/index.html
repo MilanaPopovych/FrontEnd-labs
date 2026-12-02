@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Academics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <!-- Верхня панель (Topbar) -->
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <div class="topbar__contacts">
+            <label
+              for="question-toggle"
+              class="topbar__link topbar__link--question"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <circle cx="12" cy="17" r="1" fill="currentColor" />
+              </svg>
+              <span>Have a question?</span>
+            </label>
+
+            <a href="tel:+1020123456" class="topbar__link">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>10 20 123 456</span>
+            </a>
+
+            <a href="mailto:info@mydomain.com" class="topbar__link">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="2"
+                  y="4"
+                  width="20"
+                  height="16"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="m22 6-10 7L2 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>info@mydomain.com</span>
+            </a>
+          </div>
+
+          <div class="topbar__actions">
+            <a href="auth.html?mode=login" class="btn-login">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="5"
+                  y="11"
+                  width="14"
+                  height="10"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M8 11V7a4 4 0 0 1 8 0v4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>Log In</span>
+            </a>
+            <a href="auth.html?mode=register" class="btn-register">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="9"
+                  cy="7"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <line
+                  x1="19"
+                  y1="8"
+                  x2="19"
+                  y2="14"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <line
+                  x1="22"
+                  y1="11"
+                  x2="16"
+                  y2="11"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>Register</span>
+            </a>
+          </div>
+        </div>
+        <!-- Прихований перемикач і випадаюча форма -->
+        <input
+          type="checkbox"
+          id="question-toggle"
+          class="question-toggle"
+          hidden
+        />
+
+        <div class="question-dropdown">
+          <div class="container question-dropdown__inner">
+            <div class="question-dropdown__header">
+              <h3 class="question-dropdown__title">Have a Question? Ask Us</h3>
+              <label
+                for="question-toggle"
+                class="question-dropdown__close"
+                aria-label="Закрити форму"
+                >&times;</label
+              >
+            </div>
+
+            <form class="question-form" action="#" method="post">
+              <div class="question-form__row">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <textarea
+                name="message"
+                rows="3"
+                placeholder="Write your question here..."
+                required
+              ></textarea>
+              <button type="submit" class="btn-submit">Send Question</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Основна навігація (Main Navbar) -->
+      <div class="navbar">
+        <div class="container navbar__inner">
+          <a href="#" class="logo">
+            <span class="logo__badge">A</span>
+            <span class="logo__text">Academics</span>
+          </a>
+
+          <nav class="nav" aria-label="Головне меню">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="#" class="nav__link nav__link--active">Home</a>
+              </li>
+              <li class="nav__item nav__item--dropdown">
+                <a href="about.html" class="nav__link">About Us ▾</a>
+                <ul class="dropdown">
+                  <li>
+                    <a href="about.html#teachers" class="dropdown__link">Our Teachers</a>
+                  </li>
+                  <li>
+                    <a href="about.html#university" class="dropdown__link">Our University</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav__item">
+                <a href="admissions.html" class="nav__link">Admissions</a>
+              </li>
+              <li class="nav__item">
+                <a href="courses.html" class="nav__link">Courses</a>
+              </li>
+              <li class="nav__item">
+                <a href="contact.html" class="nav__link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="socials">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--fb"
+              aria-label="Facebook"
+            ></a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--tw"
+              aria-label="Twitter"
+            ></a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--in"
+              aria-label="LinkedIn"
+            ></a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Основний контент -->
+    <main>
+      <!-- Баннер (слайдер) -->
+      <section class="hero" aria-label="Головний слайдер">
+        <div class="hero__slides">
+          <div class="hero__track">
+            <!-- Слайд 1 -->
+            <div
+              class="hero__slide"
+              style="background-image: url('images/students-0.jpg')"
+            >
+              <div class="hero__overlay"></div>
+              <div class="container hero__content">
+                <h1 class="hero__title">Academics University</h1>
+              </div>
+            </div>
+            <!-- Слайд 2 -->
+            <div
+              class="hero__slide"
+              style="background-image: url('images/students-1.jpg')"
+            >
+              <div class="hero__overlay"></div>
+              <div class="container hero__content">
+                <h2 class="hero__title">You Can Learn Anything</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Стрілки перемикання -->
+        <button
+          type="button"
+          class="hero__arrow hero__arrow--prev"
+          aria-label="Попередній слайд"
+        >
+          &#10094;
+        </button>
+        <button
+          type="button"
+          class="hero__arrow hero__arrow--next"
+          aria-label="Наступний слайд"
+        >
+          &#10095;
+        </button>
+        <!-- Крапки-індикатори знизу -->
+        <div class="hero__dots" role="tablist" aria-label="Вибір слайда">
+          <button
+            type="button"
+            class="hero__dot hero__dot--active"
+            data-slide="0"
+            aria-label="Слайд 1"
+          ></button>
+          <button
+            type="button"
+            class="hero__dot"
+            data-slide="1"
+            aria-label="Слайд 2"
+          ></button>
+        </div>
+      </section>
+
+      <!-- Переваги (лише 3 картки переваг) -->
+      <section class="features" id="admissions">
+        <div class="container">
+          <h2 class="section-title">Why Academics Works</h2>
+
+          <div class="features__grid">
+            <!-- Картка 1 -->
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M22 10v6M2 10l10-5 10 5-10 5z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Personalize Learning</h3>
+              <p class="feature-card__text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit morbi
+                hendrerit elit
+              </p>
+              <a href="courses.html" class="btn-primary">Learn More</a>
+            </article>
+
+            <!-- Картка 2 -->
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Trusted Courses</h3>
+              <p class="feature-card__text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit morbi
+                hendrerit elit
+              </p>
+              <a href="#courses" class="btn-primary">Learn More</a>
+            </article>
+
+            <!-- Картка 3 -->
+            <article class="feature-card">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M3 21h18M5 21V7l7-4 7 4v14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 21v-6h6v6M9 10h.01M15 10h.01"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-card__title">Tools for Students</h3>
+              <p class="feature-card__text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit morbi
+                hendrerit elit
+              </p>
+              <a href="#courses" class="btn-primary">Learn More</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Популярні курси (слайдер на 2 сторінки по 3 картки) -->
+      <section class="courses" id="courses">
+        <div class="container">
+          <h2 class="section-title">
+            <a href="courses.html" class="section-title__link"
+              >Popular Courses</a
+            >
+          </h2>
+          <p class="section-subtitle">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia,
+            id?
+          </p>
+
+          <div class="courses__wrapper">
+            <button
+              type="button"
+              class="courses__arrow courses__arrow--prev"
+              aria-label="Попередні курси"
+            >
+              &#8592;
+            </button>
+
+            <div class="courses__viewport">
+              <div class="courses__track">
+                <!-- Сторінка 1 (перші 3 картки) -->
+                <div class="courses__page">
+                  <article class="course-card">
+                    <div class="course-card__media">
+                      <img
+                        src="images/course-0.jpg"
+                        alt="Arithmetic"
+                        class="course-card__img"
+                      />
+                      <span class="course-card__price">$99.00</span>
+                      <div class="course-card__category">Arithmetic</div>
+                    </div>
+                    <div class="course-card__body">
+                      <h3 class="course-card__title">
+                        How To Create Mobile Apps Using Ionic
+                      </h3>
+                      <div
+                        class="course-card__rating"
+                        aria-label="Рейтинг 5 з 5"
+                      >
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="course-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Similique accusantium ipsam.
+                      </p>
+                      <a href="courses.html" class="btn-primary"
+                        >Enroll In This Course</a
+                      >
+                    </div>
+                  </article>
+
+                  <article class="course-card">
+                    <div class="course-card__media">
+                      <img
+                        src="images/course-1.jpg"
+                        alt="Mobile Application"
+                        class="course-card__img"
+                      />
+                      <span class="course-card__price">$99.00</span>
+                      <div class="course-card__category">
+                        Mobile Application
+                      </div>
+                    </div>
+                    <div class="course-card__body">
+                      <h3 class="course-card__title">
+                        How To Create Mobile Apps Using Ionic
+                      </h3>
+                      <div
+                        class="course-card__rating"
+                        aria-label="Рейтинг 5 з 5"
+                      >
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="course-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Similique accusantium ipsam.
+                      </p>
+                      <a href="courses.html" class="btn-primary"
+                        >Enroll In This Course</a
+                      >
+                    </div>
+                  </article>
+
+                  <article class="course-card">
+                    <div class="course-card__media">
+                      <img
+                        src="images/course-2.jpg"
+                        alt="Web Design"
+                        class="course-card__img"
+                      />
+                      <span class="course-card__price">$99.00</span>
+                      <div class="course-card__category">Web Design</div>
+                    </div>
+                    <div class="course-card__body">
+                      <h3 class="course-card__title">
+                        How To Create Mobile Apps Using Ionic
+                      </h3>
+                      <div
+                        class="course-card__rating"
+                        aria-label="Рейтинг 5 з 5"
+                      >
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="course-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Similique accusantium ipsam.
+                      </p>
+                      <a href="courses.html" class="btn-primary"
+                        >Enroll In This Course</a
+                      >
+                    </div>
+                  </article>
+                </div>
+                <!-- Сторінка 2 (наступні 3 картки) -->
+                <div class="courses__page">
+                  <!-- Картка 4 -->
+                  <article class="course-card">
+                    <div class="course-card__media">
+                      <img
+                        src="images/course-3.jpg"
+                        alt="UI/UX Design"
+                        class="course-card__img"
+                      />
+                      <span class="course-card__price">$85.00</span>
+                      <div class="course-card__category">UI/UX Design</div>
+                    </div>
+                    <div class="course-card__body">
+                      <h3 class="course-card__title">
+                        Modern Interface Prototyping in Figma
+                      </h3>
+                      <div
+                        class="course-card__rating"
+                        aria-label="Рейтинг 5 з 5"
+                      >
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="course-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Similique accusantium ipsam.
+                      </p>
+                      <a href="courses.html" class="btn-primary"
+                        >Enroll In This Course</a
+                      >
+                    </div>
+                  </article>
+                  <!-- Картка 5 -->
+                  <article class="course-card">
+                    <div class="course-card__media">
+                      <img
+                        src="images/course-4.jpg"
+                        alt="Data Science"
+                        class="course-card__img"
+                      />
+                      <span class="course-card__price">$120.00</span>
+                      <div class="course-card__category">Data Science</div>
+                    </div>
+                    <div class="course-card__body">
+                      <h3 class="course-card__title">
+                        Python &amp; Machine Learning Fundamentals
+                      </h3>
+                      <div
+                        class="course-card__rating"
+                        aria-label="Рейтинг 5 з 5"
+                      >
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="course-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Similique accusantium ipsam.
+                      </p>
+                      <a href="courses.html" class="btn-primary"
+                        >Enroll In This Course</a
+                      >
+                    </div>
+                  </article>
+                  <!-- Картка 6 -->
+                  <article class="course-card">
+                    <div class="course-card__media">
+                      <img
+                        src="images/course-5.jpg"
+                        alt="Frontend Development"
+                        class="course-card__img"
+                      />
+                      <span class="course-card__price">$99.00</span>
+                      <div class="course-card__category">
+                        Frontend Development
+                      </div>
+                    </div>
+                    <div class="course-card__body">
+                      <h3 class="course-card__title">
+                        Responsive Web Layouts with HTML5 &amp; CSS3
+                      </h3>
+                      <div
+                        class="course-card__rating"
+                        aria-label="Рейтинг 5 з 5"
+                      >
+                        &#9733;&#9733;&#9733;&#9733;&#9733;
+                      </div>
+                      <p class="course-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit. Similique accusantium ipsam.
+                      </p>
+                      <a href="courses.html" class="btn-primary"
+                        >Enroll In This Course</a
+                      >
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="courses__arrow courses__arrow--next"
+              aria-label="Наступні курси"
+            >
+              &#8594;
+            </button>
+          </div>
+
+          <div
+            class="courses__dots"
+            role="tablist"
+            aria-label="Сторінки курсів"
+          >
+            <button
+              type="button"
+              class="courses__dot courses__dot--active"
+              data-page="0"
+              aria-label="Сторінка 1"
+            ></button>
+            <button
+              type="button"
+              class="courses__dot"
+              data-page="1"
+              aria-label="Сторінка 2"
+            ></button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Футер: About Us + лінка на сторінку about -->
+    <footer class="about-footer" id="about">
+      <div class="container about-footer__grid">
+        <div class="about-footer__heading">
+          <h2 class="about-footer__title">About Our University</h2>
+        </div>
+        <div class="about-footer__content">
+          <p class="about-footer__text">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem nesciunt
+            quaerat ad reiciendis perferendis voluptate fugiat sunt fuga error
+            totam.
+          </p>
+          <p class="about-footer__text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus
+            assumenda omnis tempora ullam alias amet eveniet voluptas, incidunt
+            quasi aut officiis porro ad, expedita saepe necessitatibus rem
+            debitis architecto dolore? Nam omnis sapiente placeat blanditiis
+            voluptas dignissimos, itaque fugit a laudantium adipisci dolorem enim
+            ipsum cum molestias? Quod quae molestias modi fugiat quisquam.
+            Eligendi recusandae officiis debitis quas beatae aliquam!
+          </p>
+          <a href="about.html" class="about-footer__link">Read more</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

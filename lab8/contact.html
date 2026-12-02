@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <!-- Верхня панель (Topbar) -->
+      <div class="topbar">
+        <div class="container topbar__inner">
+          <div class="topbar__contacts">
+            <label
+              for="question-toggle"
+              class="topbar__link topbar__link--question"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <circle cx="12" cy="17" r="1" fill="currentColor" />
+              </svg>
+              <span>Have a question?</span>
+            </label>
+
+            <a href="tel:+1020123456" class="topbar__link">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>10 20 123 456</span>
+            </a>
+
+            <a href="mailto:info@mydomain.com" class="topbar__link">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="2"
+                  y="4"
+                  width="20"
+                  height="16"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="m22 6-10 7L2 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>info@mydomain.com</span>
+            </a>
+          </div>
+
+          <div class="topbar__actions">
+            <a href="auth.html?mode=login" class="btn-login">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="5"
+                  y="11"
+                  width="14"
+                  height="10"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path
+                  d="M8 11V7a4 4 0 0 1 8 0v4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>Log In</span>
+            </a>
+            <a href="auth.html?mode=register" class="btn-register">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="9"
+                  cy="7"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <line
+                  x1="19"
+                  y1="8"
+                  x2="19"
+                  y2="14"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <line
+                  x1="22"
+                  y1="11"
+                  x2="16"
+                  y2="11"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <span>Register</span>
+            </a>
+          </div>
+        </div>
+
+        <input
+          type="checkbox"
+          id="question-toggle"
+          class="question-toggle"
+          hidden
+        />
+
+        <div class="question-dropdown">
+          <div class="container question-dropdown__inner">
+            <div class="question-dropdown__header">
+              <h3 class="question-dropdown__title">Have a Question? Ask Us</h3>
+              <label
+                for="question-toggle"
+                class="question-dropdown__close"
+                aria-label="Закрити форму"
+                >&times;</label
+              >
+            </div>
+
+            <form class="question-form" action="#" method="post">
+              <div class="question-form__row">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <textarea
+                name="message"
+                rows="3"
+                placeholder="Write your question here..."
+                required
+              ></textarea>
+              <button type="submit" class="btn-submit">Send Question</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Основна навігація (Main Navbar) -->
+      <div class="navbar">
+        <div class="container navbar__inner">
+          <a href="index.html" class="logo">
+            <span class="logo__badge">A</span>
+            <span class="logo__text">Academics</span>
+          </a>
+
+          <nav class="nav" aria-label="Головне меню">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a href="index.html" class="nav__link">Home</a>
+              </li>
+              <li class="nav__item nav__item--dropdown">
+                <a href="about.html" class="nav__link">About Us ▾</a>
+                <ul class="dropdown">
+                  <li>
+                    <a href="about.html#teachers" class="dropdown__link"
+                      >Our Teachers</a
+                    >
+                  </li>
+                  <li>
+                    <a href="about.html#university" class="dropdown__link"
+                      >Our University</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav__item">
+                <a href="admissions.html" class="nav__link">Admissions</a>
+              </li>
+              <li class="nav__item">
+                <a href="courses.html" class="nav__link">Courses</a>
+              </li>
+              <li class="nav__item">
+                <a href="contact.html" class="nav__link nav__link--active"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <div class="socials">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--fb"
+              aria-label="Facebook"
+            ></a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--tw"
+              aria-label="Twitter"
+            ></a>
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-btn--in"
+              aria-label="LinkedIn"
+            ></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Внутрішній банер сторінки -->
+      <section
+        class="page-banner"
+        style="background-image: url('images/students-1.jpg')"
+      >
+        <div class="hero__overlay"></div>
+        <div class="container page-banner__content">
+          <h1 class="page-banner__title">Contact Us</h1>
+          <nav class="breadcrumbs" aria-label="Хлібні крихти">
+            <a href="index.html" class="breadcrumbs__link">Home</a>
+            <span class="breadcrumbs__sep">/</span>
+            <span class="breadcrumbs__current">Contact</span>
+          </nav>
+        </div>
+      </section>
+
+      <!-- Контактна інформація, графік роботи, форма та мапа -->
+      <section class="contact-section">
+        <div class="container">
+          <!-- 3 картки: Адреса, Графік роботи, Контакти -->
+          <div class="contact-cards">
+            <!-- Адреса -->
+            <article class="contact-info-card">
+              <div class="contact-info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="3"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <h2 class="contact-info-card__title">Central Administration</h2>
+              <p class="contact-info-card__line">
+                м. Київ, Україна
+              </p>
+            </article>
+
+            <!-- Графік роботи -->
+            <article class="contact-info-card">
+              <div class="contact-info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                  <polyline
+                    points="12 6 12 12 16 14"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h2 class="contact-info-card__title">Working Hours</h2>
+              <p class="contact-info-card__line">
+                Пн – Пт: 08:30 – 18:00<br />
+                Сб: 09:00 – 15:00 | Нд: Вихідний
+              </p>
+            </article>
+
+            <!-- Телефон та пошта -->
+            <article class="contact-info-card">
+              <div class="contact-info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <h2 class="contact-info-card__title">Direct Contacts</h2>
+              <p class="contact-info-card__line">
+                Тел.: <a href="tel:+1020123456">10 20 123 456</a><br />
+                Email: <a href="mailto:info@mydomain.com">info@mydomain.com</a>
+              </p>
+            </article>
+          </div>
+
+          <!-- Форма зворотного зв'язку + вбудована мапа -->
+          <div class="contact-main-grid">
+            <div class="contact-form-box">
+              <h2 class="contact-form-box__title">Get In Touch</h2>
+              <p class="contact-form-box__subtitle">
+                Маєте запитання щодо вступу чи курсів? Напишіть нам, і ми
+                відповімо найближчим часом.
+              </p>
+
+              <form class="contact-form" action="#" method="post">
+                <div class="contact-form__row">
+                  <input
+                    type="text"
+                    name="first_name"
+                    placeholder="First Name"
+                    required
+                  />
+                  <input
+                    type="text"
+                    name="last_name"
+                    placeholder="Last Name"
+                    required
+                  />
+                </div>
+                <div class="contact-form__row">
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email Address"
+                    required
+                  />
+                  <input
+                    type="tel"
+                    name="phone"
+                    placeholder="Phone Number"
+                  />
+                </div>
+                <textarea
+                  name="message"
+                  rows="5"
+                  placeholder="Your Message..."
+                  required
+                ></textarea>
+                <button type="submit" class="btn-submit">Send Message</button>
+              </form>
+            </div>
+
+            <div class="contact-map-box">
+              <iframe
+                title="Google Мапа — м. Київ"
+                src="https://maps.google.com/maps?q=Kyiv,%20Ukraine&amp;t=&amp;z=11&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="about-footer" id="footer-about">
+      <div class="container about-footer__grid">
+        <div class="about-footer__heading">
+          <h2 class="about-footer__title">About Our University</h2>
+        </div>
+        <div class="about-footer__content">
+          <p class="about-footer__text">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem nesciunt
+            quaerat ad reiciendis perferendis voluptate fugiat sunt fuga error
+            totam.
+          </p>
+          <p class="about-footer__text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus
+            assumenda omnis tempora ullam alias amet eveniet voluptas, incidunt
+            quasi aut officiis porro ad, expedita saepe necessitatibus rem
+            debitis architecto dolore? Nam omnis sapiente placeat blanditiis
+            voluptas dignissimos, itaque fugit a laudantium adipisci dolorem enim
+            ipsum cum molestias? Quod quae molestias modi fugiat quisquam.
+            Eligendi recusandae officiis debitis quas beatae aliquam!
+          </p>
+          <a href="about.html" class="about-footer__link">Read more</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
